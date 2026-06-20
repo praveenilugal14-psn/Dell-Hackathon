@@ -38,20 +38,20 @@ public class main {
         	if(history.size()>3) {
         		history.removeFirst();        	}
 
-//            int health =
-//                    healthService.calculateHealth(current);
-//
-//            String status =
-//                    healthService.getHealthStatus(health);
-//
-//            System.out.println("--------------------------------");
-//            System.out.println(current);
-//
-//            System.out.println("Health Score : "
-//                    + health);
-//
-//            System.out.println("Status : "
-//                    + status);
+           int health =
+                   healthService.calculateHealth(current);
+
+           String status =
+                   healthService.getHealthStatus(health);
+
+           System.out.println("--------------------------------");
+           System.out.println(current);
+
+           System.out.println("Health Score : "
+                   + health);
+
+           System.out.println("Status : "
+                   + status);
 
             player.next();
 
@@ -63,7 +63,7 @@ public class main {
         	}
         	d++;
         }
-       // System.out.println("------------------------------------------------------------------------------------------------------------------------------------------------------------");
+         System.out.println("------------------------------------------------------------------------------------------------------------------------------------------------------------");
          System.out.println("Issue Diagnose........");
          
          issueDiagnose.issue(data.get(0));
@@ -71,20 +71,20 @@ public class main {
          System.out.println("Failure Prediction........");
          
          prediction.predict(history);
-//         String ask="";
-//         Scanner sc = new Scanner(System.in);
-//         System.out.print("Enter 'yes' if you want to ask anything or 'no' : ");
-//        ask = sc.nextLine();
+        String ask="";
+        Scanner sc = new Scanner(System.in);
+        System.out.print("Enter 'yes' if you want to ask anything or 'no' : ");
+       ask = sc.nextLine();
          
-//         	if(ask.equals("yes"))  if{
-//        	 System.out.println("Entered if block");
+        	if(ask.equals("yes"))  {
+       	 System.out.println("Entered if block");
          System.out.println();
          System.out.println("AI Assistant........");
         	 chatBox.chat(data.get(d-1));
-//        	 System.out.println("Exiting if block");
-//         }
-        // System.out.println("------------------------------------------------------------------------------------------------------------------------------------------------------------");
-         //prediction.predict(history);
+        	 System.out.println("Exiting if block");
+         }
+         System.out.println("------------------------------------------------------------------------------------------------------------------------------------------------------------");
+         
     }
 }
 
